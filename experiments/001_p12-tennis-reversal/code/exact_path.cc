@@ -19,14 +19,16 @@ struct Tree {
     const double *offset, *base, *theta;
     double phi;
     double mass[4]{};
-    int count[3]{};
+    int count[3]{}, supported_count[3]{}, terminal_count=0;
 
-    void visit(const State& before, int depth, double weight) {
+    void visit(const State& before, int depth, double weight, bool possible=true) {
         if (depth==horizon || before.position<0) {
             int label=before.event ? 0 : before.unknown ? 2 : 1;
             mass[label]+=weight;
             mass[3]+=(before.position<0)*weight;
             ++count[label];
+            supported_count[label]+=possible;
+            terminal_count+=(before.position<0);
             return;
         }
         const int pos=before.position, server=servers[pos], n=before.observed;
@@ -79,7 +81,9 @@ struct Tree {
             }
             s.position=arcs[2*pos+1-y];
             ++s.observed;
-            visit(s,depth+1,weight*sigma(y ? eta : -eta));
+            const double branch_logit=y ? eta : -eta;
+            visit(s,depth+1,weight*sigma(branch_logit),
+                  possible && branch_logit!=-std::numeric_limits<double>::infinity());
         }
     }
 };
@@ -124,6 +128,8 @@ extern "C" void p12_exact_batch(
                        arcs,servers,breakers,offset,base,theta,phi};
         tree.visit(s,0,1.);
         std::copy_n(tree.mass,4,probabilities+4*i);
-        std::copy_n(tree.count,3,leaves+3*i);
+        std::copy_n(tree.count,3,leaves+7*i);
+        std::copy_n(tree.supported_count,3,leaves+7*i+3);
+        leaves[7*i+6]=tree.terminal_count;
     }
 }

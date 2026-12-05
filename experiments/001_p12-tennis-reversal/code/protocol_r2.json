@@ -1,0 +1,18 @@
+{
+  "scope": "P12-R2 remediation, contacted development only",
+  "legacy_base_commit": "7cecb5b5f352b1999ed154c44beb44403ac9417a",
+  "stages": ["A recovered P12 outputs", "B repaired original 245", "C repaired expanded data"],
+  "public_models": ["H1", "M0_refit", "EWMA", "role_Beta"],
+  "technical_models": ["E4_base", "E4_regularized", "E4_base_tech", "E4_dynamic_tech", "H1_conditional_head", "H1_serve_tech"],
+  "beta_kappa": 144,
+  "old_roles": "Preserve the original fold assignments. Each newly admissible earlier-event match gets a deterministic independent role via the original hash ordering/modulo schedule among additions.",
+  "evaluation": "C predicts the full eligible event outer block. Effect of expanded training is then evaluated on the original outer keys and also reported on the full block separately.",
+  "historical_variants": ["legacy", "updated conservative +7 day scenario", "updated conservative +21 day sensitivity"],
+  "primary": "H10 conditional LL2 on jointly defined E/N keys",
+  "seed": 20241212,
+  "bootstrap": 2000,
+  "alert_threshold": 0.35,
+  "paired_sign": "candidate - reference",
+  "seal": "Original seven and 2024 US Open point records excluded",
+  "status": "No new model structure or optimizer search"
+}

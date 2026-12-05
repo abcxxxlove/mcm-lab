@@ -54,6 +54,8 @@ def distribution(prefix, origins, horizon=10, *, enforce_issuance=True):
     start = perf_counter()
     g, s = prefix.game, prefix.spec
     t = np.ascontiguousarray(origins, np.int32)
+    if np.asarray(origins).ndim!=1 or not np.array_equal(t,origins):
+        raise ValueError("Origins must be integer-valued one-dimensional indices.")
     d = _validate(prefix, t, horizon, enforce_issuance)
     _, arcs, _, servers, breakers, _ = score_graph(g.rule)
     ip = [np.ascontiguousarray(a, dtype=np.int32)
@@ -62,20 +64,23 @@ def distribution(prefix, origins, horizon=10, *, enforce_issuance=True):
     graph = [np.ascontiguousarray(a, dtype=np.int32) for a in (arcs, servers, breakers)]
     logits = [np.ascontiguousarray(a, dtype=float) for a in (prefix.offset, g.base, prefix.theta)]
     mass = np.empty((len(t), 4))
-    leaves = np.empty((len(t), 3), dtype=np.int32)
+    tree = np.empty((len(t), 7), dtype=np.int32)
     ptr = lambda a: a.ctypes.data
     native()[0](len(t), ptr(t), ptr(d), horizon, *[ptr(a) for a in (*ip, *fp, *graph, *logits)],
-                s.phi, s.length, s.family, s.events, *g.cfg, ptr(mass), ptr(leaves))
+                s.phi, s.length, s.family, s.events, *g.cfg, ptr(mass), ptr(tree))
     p = mass[:, :3]
+    leaves = tree[:, :3]
     support = leaves > 0
-    if (not np.isfinite(p).all() or np.min(p) < 0 or np.any(support != (p > 0))
+    model_support = tree[:, 3:6] > 0
+    if (not np.isfinite(p).all() or np.min(p) < 0 or np.any(model_support != (p > 0))
             or not np.allclose(p.sum(1), 1., atol=3e-13, rtol=0)):
         raise ArithmeticError("Probability mass loss or reachable underflow.")
     p = p/p.sum(1,keepdims=True)
     known = p[:, :2].sum(1)
     q = np.where(p[:,2]==0.,1.,np.minimum(known,1.))
     r = np.divide(p[:, 0], known, out=np.full(len(q), np.nan), where=known > 0)
-    return dict(p=p, q=q, r=r, support=support, leaves=leaves, terminal=mass[:, 3],
+    return dict(p=p, q=q, r=r, support=support, model_support=model_support, leaves=leaves,
+                terminal=mass[:, 3], terminal_leaves=tree[:, 6],
                 elapsed=perf_counter()-start)
 
 

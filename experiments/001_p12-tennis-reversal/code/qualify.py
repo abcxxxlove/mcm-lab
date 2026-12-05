@@ -43,20 +43,23 @@ def tech_values(raw):
         pieces = [pd.to_numeric(raw.get(f"P{k}{suffix}",pd.Series(np.nan,index=raw.index)), errors="coerce")
                   for k in (1,2)]
         a,b = (q.where(q.isin([0,1])) for q in pieces)
-        # If no nonzero evidence exists in a provider-match, zeros alone
-        # cannot distinguish true absence from a default empty column.
-        if not (a.eq(1)|b.eq(1)).any():
-            a,b = a*float("nan"),b*float("nan")
         if col in ["ace", "winner"]:
             a = a.where(~a.eq(1)|raw.y.eq(1))
             b = b.where(~b.eq(1)|raw.y.eq(0))
         if col == "ue":
             a = a.where(~a.eq(1)|raw.y.eq(0))
             b = b.where(~b.eq(1)|raw.y.eq(1))
+        # Provider-match zero-only streams can denote missingness. Admit
+        # zeros only after a compatible positive has appeared in the same
+        # completed prefix, independently for the two source columns.
+        a,b = (v.where(v.eq(1).cummax()) for v in (a,b))
         if col == "winner":
             p1 = pd.to_numeric(raw.get("P1Ace",pd.Series(np.nan,index=raw.index)),errors="coerce")
             p2 = pd.to_numeric(raw.get("P2Ace",pd.Series(np.nan,index=raw.index)),errors="coerce")
-            a,b = a.where(p1.ne(1),0.),b.where(p2.ne(1),0.)
+            # An ace changes the non-ace winner count only where both
+            # fields have source evidence at this point.
+            a = a.mask(a.notna() & p1.eq(1),0.).where(p1.notna())
+            b = b.mask(b.notna() & p2.eq(1),0.).where(p2.notna())
         x[f"x_{dict(ace='ace',winner='non_ace_winner',ue='unforced_error',net='net_approach')[col]}_rate_w10_delta"] = (
             a.rolling(10,min_periods=7).mean()-b.rolling(10,min_periods=7).mean())
     return x.reset_index(drop=True)
@@ -84,7 +87,7 @@ def new_serve_features(raw):
     return pd.DataFrame(out).reset_index(drop=True)
 
 
-def extend(root, baseline, out):
+def extend(root, baseline, out, *, expanded=False, additions=None, legacy_input=None):
     from batch3.history_calendar import legal_pool, KEY
     from batch8b.external_study import (EVENTS, DRAWS, EXT, RAW, name, resolve,
         identity_source, actual_point_data, mcp_cohort, refs)
@@ -112,13 +115,19 @@ def extend(root, baseline, out):
              register(oriented_path,root,"P4 verified derived directions","pre-event ability"),
              register(root/EXT/"USTA_2023_draw_roster.csv",root,DRAWS["US23"],"official draw-derived player identity")]
     data=[]; metadata=[]; availability=[]; history=[]
+    new_history=pd.read_parquet(additions) if additions is not None else None
+    prior=pd.read_parquet(legacy_input,columns=["match_id","eta_ref_1","eta_ref_2"]).drop_duplicates()         if legacy_input is not None else None
+    if prior is not None:
+        if prior.match_id.duplicated().any() or set(prior.match_id)&past:
+            raise ValueError("Invalid P12 legacy reference snapshot")
+        prior=prior.set_index("match_id")
 
     def accept(candidates, cohort, cutoff, surface, tag):
         candidates.sort(key=lambda u:(u[0]["match_id"] not in known,
             sha256(f"{SEED}/{u[0]['identity_key']}".encode()).digest()))
         ids_list={row["identity_key"] for row,_ in candidates}
         if len(ids_list)!=len(candidates): raise ValueError("Duplicate canonical matchup")
-        target=candidates[:EVENT_LIMIT]
+        target=candidates if expanded else candidates[:EVENT_LIMIT]
         if not target: return
         ids=sorted({row[c] for row,q in target for c in ("p1_id","p2_id")})
         sel=json.loads((baseline/"inputs/selection.json").read_text(encoding="utf-8"))
@@ -138,13 +147,33 @@ def extend(root, baseline, out):
                                 available[KEY].drop_duplicates().to_csv(index=False,lineterminator="\n").encode()).hexdigest(),
                             optimization=hist.diagnostics, excluded_event_tag=tag))
         support=available[available.surface.eq(surface)]
+        updated=alt=None
+        if new_history is not None:
+            extra=new_history[new_history.eligible_end.ge(lower)&new_history.available_proxy.lt(date)&
+                              ~new_history.event_id.str.startswith(tag)]
+            # Refitting the original structure on a wider legal/proxy pool.
+            joined=pd.concat([available,extra],ignore_index=True)
+            if joined.duplicated(KEY+["server_id"]).any() or not joined.eligible_end.lt(date).all():
+                raise ValueError("Updated history duplicate or future entry")
+            weights=2.**(-(date-joined.eligible_end).dt.days.to_numpy()/365)
+            updated=fit(joined,date,Hyper(**sel["hyper"]),weights,extra_ids=ids)
+            sensitivity=pd.concat([available,extra[extra.available_proxy.add(pd.Timedelta(days=14)).lt(date)]])
+            alt=fit(sensitivity,date,Hyper(**sel["hyper"]),
+                    2.**(-(date-sensitivity.eligible_end).dt.days.to_numpy()/365),extra_ids=ids)
+            from p12_history_r2 import fit_record
+            history[-1].update(updated=fit_record(updated,joined,extra,date,surface,ids),
+                delayed_sensitivity=fit_record(alt,sensitivity,sensitivity.iloc[len(available):],date,surface,ids))
+            if not updated.diagnostics["success"] or not alt.diagnostics["success"]:
+                raise ArithmeticError(f"Updated history optimizer: {cohort}")
         archived=selected[selected.cohort.eq(cohort)].set_index("match_id")
         for i,(row,raw) in enumerate(candidates):
             key=row["match_id"]
-            if i>=EVENT_LIMIT:
+            if not expanded and i>=EVENT_LIMIT:
                 row.update(use="valid_above_predeclared_cap")
                 continue
             a,b=refs(hist,row["p1_id"],row["p2_id"],surface)
+            if prior is not None and key in prior.index:
+                a,b=map(float,prior.loc[key,["eta_ref_1","eta_ref_2"]])
             previous=key in known
             if previous:
                 # r3 historical fit used a different extra-ID set. Record rather
@@ -159,6 +188,9 @@ def extend(root, baseline, out):
             qc=raw[["point_no","server","y"]].reset_index(drop=True).assign(
                 match_id=key,cohort=cohort,rule=row["rule"],eta_ref_1=a,eta_ref_2=b,
                 p1_id=row["p1_id"],p2_id=row["p2_id"],surface=surface,use=row["use"])
+            if updated is not None:
+                qc["updated_ref_1"],qc["updated_ref_2"]=refs(updated,row["p1_id"],row["p2_id"],surface)
+                qc["delayed_ref_1"],qc["delayed_ref_2"]=refs(alt,row["p1_id"],row["p2_id"],surface)
             data.append(pd.concat([qc,tech_values(raw),new_serve_features(raw)],axis=1))
             for field in TECH_FIELDS:
                 vals=pd.to_numeric(raw.get(field,pd.Series(np.nan,index=raw.index)),errors="coerce")
@@ -238,6 +270,10 @@ def extend(root, baseline, out):
 if __name__=="__main__":
     ap=ArgumentParser(description=__doc__)
     ap.add_argument("project",type=Path);ap.add_argument("baseline",type=Path);ap.add_argument("out",type=Path)
+    ap.add_argument("--expanded",action="store_true")
+    ap.add_argument("--history-additions",type=Path)
+    ap.add_argument("--legacy-input",type=Path)
     args=ap.parse_args()
     sys.path.insert(0,str(args.baseline.resolve()/"src"))
-    extend(args.project.resolve(),args.baseline.resolve(),args.out.resolve())
+    extend(args.project.resolve(),args.baseline.resolve(),args.out.resolve(),expanded=args.expanded,
+           additions=args.history_additions,legacy_input=args.legacy_input)

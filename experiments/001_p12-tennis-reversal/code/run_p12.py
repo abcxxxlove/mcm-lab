@@ -42,7 +42,7 @@ def labels_for(g, frame):
     return q
 
 
-def load(baseline,data,stage):
+def load(baseline,data,stage,*,reference="legacy"):
     from batch8b.portable import PublicGame,MODERN5
     from p12_models import TECH,point_frame,features
     m=json.loads((baseline/"sync_manifest.json").read_text(encoding="utf-8"))
@@ -67,6 +67,13 @@ def load(baseline,data,stage):
         if set(expanded.match_id)!=permitted:
             raise ValueError("Incomplete authorized expanded input")
         expanded["split"]=expanded["use"]
+        if reference!="legacy":
+            if reference not in ("updated","delayed"):
+                raise ValueError("Unknown historical reference variant")
+            cols=[f"{reference}_ref_1",f"{reference}_ref_2"]
+            if not np.isfinite(expanded[cols]).all().all():
+                raise ValueError("Incomplete R2 historical references")
+            expanded[["eta_ref_1","eta_ref_2"]]=expanded[cols].to_numpy()
         frames.update({k:g.reset_index(drop=True) for k,g in expanded.groupby("match_id")})
     games={}; targets={}; feats={}; pts={}; cohorts={}
     for key, f in frames.items():
