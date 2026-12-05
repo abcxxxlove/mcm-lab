@@ -1,0 +1,10 @@
+{
+  "code_commit": "95bf0914903cba294a01ee549751eda93538c548",
+  "repository": "https://github.com/abcxxxlove/mcm-lab",
+  "scope": "Published P12 training source snapshot",
+  "code_traceability": "The 15 code/config/dependency files match the team acceptance ZIP SHA-256 entries.",
+  "validation": {
+    "macOS_P12_specialized_tests": 21,
+    "native_windows_tested": false
+  }
+}
