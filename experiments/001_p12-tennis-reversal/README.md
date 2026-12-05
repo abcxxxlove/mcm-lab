@@ -43,3 +43,7 @@
     .\.venv\Scripts\python.exe code\reproduce.py --p11 "C:\MCM\P11_论文写作交接包_r2" --material "C:\MCM\P12_验收材料" --out ".\runs\p12-win" --compare
 
 原 macOS arm64 研究交付从公开版相同字节的代码与团队归档输入重训复算，隔离运行约 200 秒。原 P10 的 4 项及 P12 的 21 项检查通过。Windows x64 依赖解析已检查，原生执行尚待验证。
+
+## P12-R2 第二阶段整改
+
+固定原反转口径，追加时序修复、历史参照与扩充开发对照。见 [第二轮整改验收报告](records/P12_第二轮整改验收报告.md) 和 [R2 复现指南](records/r2_reproduction.md)。

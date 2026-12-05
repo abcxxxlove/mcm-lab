@@ -14,3 +14,11 @@ D04,learning sizes by legal fold,passed,33 point-size-model fold variants with r
 F01,complete horizon auxiliary prediction,passed,12174 known complete horizon starts,feedback/F01_scores.csv
 A03,legal fixed ability simulation,passed,24 match reference prefixes and 20 replicates per match,diagnostics/legal_random_reference.csv
 G,independent candidate opening,not triggered,no candidate meets development practical screening and alert stability,protocol_feedback.json
+R2-01,causal prefix qualification,passed,original 245 external matches; two affected heads refitted,results/r2/technical_ab_common.csv
+R2-02,history date proxy extension,partially qualified,official event ends verified; actual point-stat availability unknown,results/r2/history_source_lock.json
+R2-03,eligibility expansion,passed,114 additional completed matches; legacy folds retained,results/r2/c_legacy_role_counts.csv
+R2-03 debug,point scores interface,corrected,initial run stopped on five arguments supplied to four-argument function; no result emitted,local R2 run_first.log
+R2-04 debug,condition availability columns,corrected,initial statistical run stopped on absent merge suffix; use common availability field,local R2 debug_audit_first_pass
+R2-05 debug,terminal path fixture expectation,corrected,additional legal branches terminate before H10 even where realized path terminates at H10,local R2 pytest_r2_initial.log
+R2-05,fixed native path boundaries and E8 preparatory gradient,passed,38 Python cases and four native public synthetic scenarios,code/test_r2_boundaries.py
+R2-06,independent macOS source rebuild,passed,"source qualification and all four fits, 52 result and parameter files compared",local R2 隔离 复现/reproduction.json

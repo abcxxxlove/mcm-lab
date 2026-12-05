@@ -1,0 +1,21 @@
+{
+  "files": [
+    {
+      "name": "atp_matches_2023.csv",
+      "sha256": "9b9671aa7c8156e74c2e4466675b7ed4e762bb8a58b7237a30daefd84ffceff5"
+    },
+    {
+      "name": "atp_matches_2024.csv",
+      "sha256": "73aec32247a0db68d8aa8fd8003eefea132905177f1cb145502d9215b53311be"
+    }
+  ],
+  "snapshot": "83733587353df8a41f2fd4f516147d5aa83f5a8d",
+  "archive_2024_blob": "c401319bc1dec4633dd2c730aa5a7a7376e176f8",
+  "provider": "Jeff Sackmann / Tennis Abstract, CC BY-NC-SA 4.0",
+  "qualified_matches": 1934,
+  "eligible_events": 43,
+  "exact_stat_availability_verified": false,
+  "main_proxy": "documented local final date + 1 UTC buffer day + 7 days",
+  "sensitivity": "14 additional days",
+  "sealed_tour_point_files_read": 0
+}

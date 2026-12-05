@@ -8,3 +8,8 @@ P12-I06,技术现场时延与部分缺失,科学限制,technical_common.csv与fe
 P12-I07,分角色更新的有限效益,保留研究,feedback/scores.csv与paired.csv,不替换P9主模型
 P12-I08,E8联合目标,本轮未启动,03_科学实验、告警及论文证据.md,局部效益不足以支持
 P12-I09,原P6的T1/T3校准,历史限制继续,P11官方冻结推断报告,不在P12追加推断
+P12-Audit01,技术列前缀时间资格,修复并回归,r2/temporal_feature_impact.csv,保留现场时延的独立限制
+P12-Audit02,114场额外比赛,全数纳入,r2/c_legacy_role_counts.csv,保持时间前向和独立封存
+P12-Audit03,条件AP术语,已澄清,P12_第二轮整改验收报告.md,起点级条件AP与事件告警分列
+P12-R2-04,首轮CI工作流YAML解析失败,后续两平台均通过,r2_ci_status.json,保留失败运行号
+P12-R2-05,混合charting源筛选发生在CSV解析之后,已前移并隔离重跑,code/qualify.py,按目标赛事键白名单后才解析逐分字段

@@ -1,0 +1,658 @@
+{
+  "repo_paths": {
+    ".github/workflows/p12-math.yml": {
+      "sha256": "0f530bc7c6ea8cd3ccef90d3a995c878df66d3e12e0ba564745428bf170280ae",
+      "bytes": 1655
+    },
+    "experiments/001_p12-tennis-reversal/README.md": {
+      "sha256": "f2e14cbba51d507ee58575fb46c6b441fb9e9ddc153cdaab9c977641be59b5fe",
+      "bytes": 4074
+    },
+    "experiments/001_p12-tennis-reversal/code/audit_r2.py": {
+      "sha256": "a80c1152e78e770fcaa5b15549f17444bb2aaa10ec6ba7cac448cd46dd4f1f73",
+      "bytes": 8475
+    },
+    "experiments/001_p12-tennis-reversal/code/exact_path.cc": {
+      "sha256": "6f2d5fc8de2b9eded1d6aaeebaa6ba0513cb1f94782e028d100171ede6f0bd2a",
+      "bytes": 5715
+    },
+    "experiments/001_p12-tennis-reversal/code/exact_path.py": {
+      "sha256": "c7e9f8e8850df86bd5f1ce374adc68075bca97ca111a3a659f93af1a9b4bc626",
+      "bytes": 7058
+    },
+    "experiments/001_p12-tennis-reversal/code/p12_history_r2.py": {
+      "sha256": "aba41ccd54b8c73807e081e4b2921df68fd339dbccad2636c7f23a369bc0c53c",
+      "bytes": 7094
+    },
+    "experiments/001_p12-tennis-reversal/code/protocol_r2.json": {
+      "sha256": "a30bc7a4727063c8ed8ba20a31780782067459453074bd7250e92fdae1fea87d",
+      "bytes": 1248
+    },
+    "experiments/001_p12-tennis-reversal/code/qualify.py": {
+      "sha256": "365c5a01ea3e4bf965e0582f7bb8da497d627bfe4aef7236a0e0ada5c28ed4d5",
+      "bytes": 19198
+    },
+    "experiments/001_p12-tennis-reversal/code/reproduce_r2.py": {
+      "sha256": "597b0e788b8f6a0dc5230c9025231fd228c3234144c707720f03a9420abfd75e",
+      "bytes": 5137
+    },
+    "experiments/001_p12-tennis-reversal/code/run_p12.py": {
+      "sha256": "7b1494331cf1aa3e7f67d14aa342490f24660f89011245831e70b00b8f81f532",
+      "bytes": 27955
+    },
+    "experiments/001_p12-tennis-reversal/code/run_r2.py": {
+      "sha256": "7431940a4a7e9a65be6bcf4100dbcd6763a34a3dbd395f338459df0903eee2cc",
+      "bytes": 11981
+    },
+    "experiments/001_p12-tennis-reversal/code/test_r2_boundaries.py": {
+      "sha256": "8935a35d677bd98544364038fc00afc543219318f682dd251b1b0bdb591f5d28",
+      "bytes": 4446
+    },
+    "experiments/001_p12-tennis-reversal/code/test_r2_native.cpp": {
+      "sha256": "7312f489de1a6acc4083a0d82e1f4c1d5390971afddf5e7ab6e0454aff2b6472",
+      "bytes": 2668
+    },
+    "experiments/001_p12-tennis-reversal/code/test_r2_public.py": {
+      "sha256": "4efa1aead400691313bbc2a9682376c8183b86bcd385550373f86249850aaeef",
+      "bytes": 2691
+    },
+    "experiments/001_p12-tennis-reversal/records/P12_第二轮整改验收报告.md": {
+      "sha256": "e97dddc8d7d985bd93d83a07bfa4350d4ba2a06b9fcd1745fecb65ed5f01e22b",
+      "bytes": 13251
+    },
+    "experiments/001_p12-tennis-reversal/records/experiment_history.csv": {
+      "sha256": "b6843f3d9f8d5e984b98888e6186d7f155b28af6de4ade4135313d348fcab098",
+      "bytes": 3322
+    },
+    "experiments/001_p12-tennis-reversal/records/feature_eligibility_report.md": {
+      "sha256": "e60c7c460c5ecf73bd2d70ec2735b3ce7c551fafc45f664fd211564e32a42fd0",
+      "bytes": 3149
+    },
+    "experiments/001_p12-tennis-reversal/records/feature_temporal_qualification.csv": {
+      "sha256": "6461a3e58f717036b51325e40b5e4f601d51f9f50f4020ec47b174e9a6da7d51",
+      "bytes": 14991
+    },
+    "experiments/001_p12-tennis-reversal/records/issues.csv": {
+      "sha256": "c399db3ca0a063b77dabfb0ebb0b116103a1a7152917c5734ff77d2739b954c4",
+      "bytes": 1701
+    },
+    "experiments/001_p12-tennis-reversal/records/r2_ci_status.json": {
+      "sha256": "cdf0c1a1da84253e9b25a0b1b76d38d170e2265af7e75df735a82d82b27840bb",
+      "bytes": 3448
+    },
+    "experiments/001_p12-tennis-reversal/records/r2_reproduction.md": {
+      "sha256": "e048aa45e2a1bcc741074e027b8bf558930bfa02bdcd2a69a83356cf2d26102c",
+      "bytes": 2859
+    },
+    "experiments/001_p12-tennis-reversal/records/r2_reproduction_summary.json": {
+      "sha256": "e4c07f16da2bd4d9c6249e71619eae0348555573399da27c2120ac0553b2fc58",
+      "bytes": 2330
+    },
+    "experiments/001_p12-tennis-reversal/records/source_registry.csv": {
+      "sha256": "2f053b5128fe583aea326cfa9f233f50a5696d172d00358f2bcd8cc9b4587ce0",
+      "bytes": 5581
+    },
+    "experiments/001_p12-tennis-reversal/results/r2/b_legacy_common_policies.csv": {
+      "sha256": "302a83c6ea99ec32b4bdd294f9dba3015c8d46be487318eb36e5548d8a02bff0",
+      "bytes": 9916
+    },
+    "experiments/001_p12-tennis-reversal/results/r2/b_legacy_common_scores.csv": {
+      "sha256": "4e27cb6e8b4271f4ef1d9d1e7fb468bdf25695aeb5999a07a86ad9fffbfb9abd",
+      "bytes": 3149
+    },
+    "experiments/001_p12-tennis-reversal/results/r2/b_legacy_event_scores.csv": {
+      "sha256": "8830b5367effb15e147fb0e993450fe098aff47437839d1d1ef3741ccc53e7ca",
+      "bytes": 9523
+    },
+    "experiments/001_p12-tennis-reversal/results/r2/b_legacy_policies.csv": {
+      "sha256": "2a1c77622aaaf2195d8240f0098f72ff35232c54690176e03cf057b9cbb3e1ad",
+      "bytes": 58629
+    },
+    "experiments/001_p12-tennis-reversal/results/r2/b_legacy_reliability.csv": {
+      "sha256": "1d610b2dc287abac246e3b5e13030dd9fadd985dac7f6aecca520c2e6bfe2cce",
+      "bytes": 17934
+    },
+    "experiments/001_p12-tennis-reversal/results/r2/b_legacy_role_counts.csv": {
+      "sha256": "c0d10e2038c852b8f141566ecb83214fda67405c82f49a14b44f04b2b8213c64",
+      "bytes": 381
+    },
+    "experiments/001_p12-tennis-reversal/results/r2/b_legacy_scores.csv": {
+      "sha256": "4e27cb6e8b4271f4ef1d9d1e7fb468bdf25695aeb5999a07a86ad9fffbfb9abd",
+      "bytes": 3149
+    },
+    "experiments/001_p12-tennis-reversal/results/r2/c_delayed_common_policies.csv": {
+      "sha256": "b7018836a61007256c13c15c57c5770ac05b86cc9c7e8136741fecec643de6e6",
+      "bytes": 2028
+    },
+    "experiments/001_p12-tennis-reversal/results/r2/c_delayed_common_scores.csv": {
+      "sha256": "c6d3ae43d3671291388d5d49ed177c9c35ff53d3bffa3771ca7167e771341177",
+      "bytes": 753
+    },
+    "experiments/001_p12-tennis-reversal/results/r2/c_delayed_event_scores.csv": {
+      "sha256": "73197105d4097d5c4ec5f499ccd06c8f93244459000da63115a69f1940171c58",
+      "bytes": 2018
+    },
+    "experiments/001_p12-tennis-reversal/results/r2/c_delayed_policies.csv": {
+      "sha256": "300df6bce02e4ce9b1dc5795572013d2972e1206264be4e1d85b44ac3ca48940",
+      "bytes": 11442
+    },
+    "experiments/001_p12-tennis-reversal/results/r2/c_delayed_reliability.csv": {
+      "sha256": "94e3307d69d476dffb63df6e30dc5c6b820d107d2766326f2c924ae45148840b",
+      "bytes": 3419
+    },
+    "experiments/001_p12-tennis-reversal/results/r2/c_delayed_role_counts.csv": {
+      "sha256": "ae9db1c5dc4bd85798ac876b4047263a3c89af93341eead07478ec1491789a4b",
+      "bytes": 387
+    },
+    "experiments/001_p12-tennis-reversal/results/r2/c_delayed_scores.csv": {
+      "sha256": "7c2d90537c5fd2cc981ebbb3b32330cfc5b30ef46f51f1a62d130458b45e53cd",
+      "bytes": 750
+    },
+    "experiments/001_p12-tennis-reversal/results/r2/c_legacy_common_policies.csv": {
+      "sha256": "f809735525a1a96361aabf8553d059b5caae65f590a9f5bfdba4925ca9230fab",
+      "bytes": 10068
+    },
+    "experiments/001_p12-tennis-reversal/results/r2/c_legacy_common_scores.csv": {
+      "sha256": "737d7ebaef55c452a787fdefd56b72a212aacedd924cdb76f18ed0572a550215",
+      "bytes": 3150
+    },
+    "experiments/001_p12-tennis-reversal/results/r2/c_legacy_event_scores.csv": {
+      "sha256": "67357925af5e4d2c0cddea3986b106aac9214e667cb6a454bafb8501a58d903d",
+      "bytes": 9527
+    },
+    "experiments/001_p12-tennis-reversal/results/r2/c_legacy_policies.csv": {
+      "sha256": "efecf005663b47e00b2146973545acaa32557dd7a5604a3e7089e783b2235001",
+      "bytes": 58242
+    },
+    "experiments/001_p12-tennis-reversal/results/r2/c_legacy_reliability.csv": {
+      "sha256": "961591b19426bc5334d0e3251ed282add8726e94906a73d91b644245916a5e54",
+      "bytes": 18280
+    },
+    "experiments/001_p12-tennis-reversal/results/r2/c_legacy_role_counts.csv": {
+      "sha256": "ae9db1c5dc4bd85798ac876b4047263a3c89af93341eead07478ec1491789a4b",
+      "bytes": 387
+    },
+    "experiments/001_p12-tennis-reversal/results/r2/c_legacy_scores.csv": {
+      "sha256": "0f83ce48ad434795fd09c82fd02abf1951ad93d8afd5a3044e3048cf52c5350d",
+      "bytes": 3154
+    },
+    "experiments/001_p12-tennis-reversal/results/r2/c_updated_common_policies.csv": {
+      "sha256": "b0f6a3803bd11698aaabcb6d2c0d2f76610a4bebc61d82f2e168cc81ff103bbb",
+      "bytes": 2008
+    },
+    "experiments/001_p12-tennis-reversal/results/r2/c_updated_common_scores.csv": {
+      "sha256": "2aa1f12c8429bc5c88808359357d00f022eaa8bdc79daf3fe6e3a3d228f5ab64",
+      "bytes": 749
+    },
+    "experiments/001_p12-tennis-reversal/results/r2/c_updated_event_scores.csv": {
+      "sha256": "af4902f3be7951871a400f15f20f382f86992acaae1b9355b07e8ab16b993648",
+      "bytes": 2013
+    },
+    "experiments/001_p12-tennis-reversal/results/r2/c_updated_policies.csv": {
+      "sha256": "ffa7964b04e453f227a4ef478787afd687c38fbbb5cd2dcabf57b5ce5f315152",
+      "bytes": 11468
+    },
+    "experiments/001_p12-tennis-reversal/results/r2/c_updated_reliability.csv": {
+      "sha256": "41b8a520915e0ec1f8b634b2ce7060d111df9c77b53c953ab9012bf5521c7587",
+      "bytes": 3381
+    },
+    "experiments/001_p12-tennis-reversal/results/r2/c_updated_role_counts.csv": {
+      "sha256": "ae9db1c5dc4bd85798ac876b4047263a3c89af93341eead07478ec1491789a4b",
+      "bytes": 387
+    },
+    "experiments/001_p12-tennis-reversal/results/r2/c_updated_scores.csv": {
+      "sha256": "1a67ae51b25d54a1c89ba000f0cc0aab763a03e1d95c06fa01a1bd7b1f1480c2",
+      "bytes": 754
+    },
+    "experiments/001_p12-tennis-reversal/results/r2/event_sensitivity.csv": {
+      "sha256": "6c4e7bf4ce248315a1cadc0ada4431ac5e4b7ec30fc74a7398bec31d0abe5eba",
+      "bytes": 76637
+    },
+    "experiments/001_p12-tennis-reversal/results/r2/history_event_audit.csv": {
+      "sha256": "502f4f6eed7239935fc51facf9aa4c611948a3af1a813c22e6821228a654c4de",
+      "bytes": 12363
+    },
+    "experiments/001_p12-tennis-reversal/results/r2/history_source_lock.json": {
+      "sha256": "9113a906176c30cedeb419213ca4880affce4052553fbdca38af594752ff89aa",
+      "bytes": 729
+    },
+    "experiments/001_p12-tennis-reversal/results/r2/paired.csv": {
+      "sha256": "a15e0dc016abd719570792d83ad8dc332bf0129fb1586e3a258f555ef96fca8f",
+      "bytes": 125654
+    },
+    "experiments/001_p12-tennis-reversal/results/r2/technical_ab_common.csv": {
+      "sha256": "abd3d024c7e845eca5ac664fcbc414b2511c936cf7e00c6bbc04a05b0f1305e1",
+      "bytes": 3953
+    },
+    "experiments/001_p12-tennis-reversal/results/r2/temporal_feature_impact.csv": {
+      "sha256": "35dcdbf4d763c81e218b0c340efe208a053914f6728324dbb07a9061cb61b075",
+      "bytes": 1542
+    }
+  },
+  "team_only_paths_relative_to_review_run": {
+    "history_update/additions.parquet": {
+      "sha256": "461b52b2033407c910b957d7946818af2e3c7de8df5c75a5b9755fb0facd7917",
+      "bytes": 41378
+    },
+    "history_update/history_event_audit.csv": {
+      "sha256": "502f4f6eed7239935fc51facf9aa4c611948a3af1a813c22e6821228a654c4de",
+      "bytes": 12363
+    },
+    "history_update/history_source_lock.json": {
+      "sha256": "9113a906176c30cedeb419213ca4880affce4052553fbdca38af594752ff89aa",
+      "bytes": 729
+    },
+    "input_b/data_qualification.csv": {
+      "sha256": "5d2d111e91aeb0116bc8b80f67ab4f69d4cbcb61e6cf5903301c456595a7eb6c",
+      "bytes": 145156
+    },
+    "input_b/data_registry.csv": {
+      "sha256": "ffb8973edca6db4102a6bf646d1414f2b5b81f30c3995da8a0778f7e225bffa7",
+      "bytes": 5226
+    },
+    "input_b/expanded_development.parquet": {
+      "sha256": "99ace944c0e1dc96ea81779fe13b3d0376dd4f32035b74ed6fae83824341f41e",
+      "bytes": 442485
+    },
+    "input_b/feature_availability.csv": {
+      "sha256": "9d0f7ac229bc463aff5453575e4689b0dc3934bd5d1215c3a0ad0c2b9752d91f",
+      "bytes": 234896
+    },
+    "input_b/history_qualification.json": {
+      "sha256": "894e0a2aa655341927388a2b7433fa7a100ae20303917b2514aad46b59011095",
+      "bytes": 4885
+    },
+    "input_b/setup_run.json": {
+      "sha256": "50ff47317f8ba10eeaece1a401f12a906f5975f879b6d7461bcc7a69cee1f4f7",
+      "bytes": 78
+    },
+    "input_b/split_manifest.json": {
+      "sha256": "00488a0fe148ee4ff3154ebc1c54d31f3f9567406a0aafe65ffe3bad7235e4a1",
+      "bytes": 9301
+    },
+    "input_c/data_qualification.csv": {
+      "sha256": "29d75d447b4583590ef8f72604637179e2f99e69bbdff0e94c4a0826aadd99f9",
+      "bytes": 151717
+    },
+    "input_c/data_registry.csv": {
+      "sha256": "ffb8973edca6db4102a6bf646d1414f2b5b81f30c3995da8a0778f7e225bffa7",
+      "bytes": 5226
+    },
+    "input_c/expanded_development.parquet": {
+      "sha256": "0bf4063f84f9943cc1277cec14c56f8a73d24491b6bb0a9884bd46cbfdaf8f7a",
+      "bytes": 654479
+    },
+    "input_c/feature_availability.csv": {
+      "sha256": "820a9225b745d82d2adb18bb9768263c0c08b0c300c6efe6def5a1f288819dbc",
+      "bytes": 336579
+    },
+    "input_c/history_qualification.json": {
+      "sha256": "6fe4026afaeaee75cf1ab87daf40f2b604ceb2d256e87f04df3b417426baeda8",
+      "bytes": 727789
+    },
+    "input_c/setup_run.json": {
+      "sha256": "37aa92e8a91afc35480e909430fbb61d425946978fecd0e0d369f5e286092da2",
+      "bytes": 78
+    },
+    "input_c/split_manifest.json": {
+      "sha256": "7602cdc08f8d75b0a0463a1c6905ee86782cc1d9b221bf06a56a1040a4e63c5d",
+      "bytes": 12299
+    },
+    "run_b_legacy/alerts.csv": {
+      "sha256": "c481a78ebe2cacc54cf06b00c6ca49cb598397f54525f3a6adf3c28bafe2d8ad",
+      "bytes": 1702540
+    },
+    "run_b_legacy/by_match.csv": {
+      "sha256": "0ac5d570311437b4241a1f066c259ef84f1b6c2cce1341f3b212ae9806fe932c",
+      "bytes": 551205
+    },
+    "run_b_legacy/common_policies.csv": {
+      "sha256": "302a83c6ea99ec32b4bdd294f9dba3015c8d46be487318eb36e5548d8a02bff0",
+      "bytes": 9916
+    },
+    "run_b_legacy/common_scores.csv": {
+      "sha256": "4e27cb6e8b4271f4ef1d9d1e7fb468bdf25695aeb5999a07a86ad9fffbfb9abd",
+      "bytes": 3149
+    },
+    "run_b_legacy/event_scores.csv": {
+      "sha256": "8830b5367effb15e147fb0e993450fe098aff47437839d1d1ef3741ccc53e7ca",
+      "bytes": 9523
+    },
+    "run_b_legacy/folds.json": {
+      "sha256": "2f55a635e206763ac41cb8b09fadbe51f27416a66451ed3c8e437511f256000e",
+      "bytes": 20802
+    },
+    "run_b_legacy/parameters.json": {
+      "sha256": "1dbc70da4240c59e8ebe9428fe74b3953857a2b664c13baee746b64107a38eeb",
+      "bytes": 71749
+    },
+    "run_b_legacy/point_predictions.parquet": {
+      "sha256": "e9780471ce01dbd00b15a4ab8567872223e328821db4f98507c3ebbc0635597f",
+      "bytes": 5778788
+    },
+    "run_b_legacy/policies.csv": {
+      "sha256": "2a1c77622aaaf2195d8240f0098f72ff35232c54690176e03cf057b9cbb3e1ad",
+      "bytes": 58629
+    },
+    "run_b_legacy/predictions.parquet": {
+      "sha256": "a80e32fd247be9fa1ee2c760f94e05c924842f0ca6b8a618bbd538e76673ea43",
+      "bytes": 5341364
+    },
+    "run_b_legacy/protocol_lock.json": {
+      "sha256": "d44799840b16020506d07b23f7ad73d095eaa6a26abb909d538285ea1e697c0d",
+      "bytes": 1546
+    },
+    "run_b_legacy/reliability.csv": {
+      "sha256": "1d610b2dc287abac246e3b5e13030dd9fadd985dac7f6aecca520c2e6bfe2cce",
+      "bytes": 17934
+    },
+    "run_b_legacy/role_counts.csv": {
+      "sha256": "c0d10e2038c852b8f141566ecb83214fda67405c82f49a14b44f04b2b8213c64",
+      "bytes": 381
+    },
+    "run_b_legacy/run_summary.json": {
+      "sha256": "a805ce4d11cb076055ee22a8c9a10e4430e39134011966f8e5123b7230bd82d8",
+      "bytes": 1065
+    },
+    "run_b_legacy/scores.csv": {
+      "sha256": "4e27cb6e8b4271f4ef1d9d1e7fb468bdf25695aeb5999a07a86ad9fffbfb9abd",
+      "bytes": 3149
+    },
+    "run_b_legacy/serve_technical_common.csv": {
+      "sha256": "d85a683220085084efc34550981ff6fba99c888b1615a41b690f1b03a3d58c39",
+      "bytes": 3116
+    },
+    "run_b_legacy/technical_common.csv": {
+      "sha256": "cd8e5a9b027ea56041455d1606074aea27a827d7ee1a27f6e53fc85d7f9fbd59",
+      "bytes": 3082
+    },
+    "run_b_legacy/trials.csv": {
+      "sha256": "51bf3bae50aee9fe1e12322d7a0426123c6e2f2f59ce64b2b9e26b88be48c8d0",
+      "bytes": 2214
+    },
+    "run_c_legacy/alerts.csv": {
+      "sha256": "201006dff174267f185c782fcbbdb8ba42a66695dfc72ea0ea042a65763f381c",
+      "bytes": 2337115
+    },
+    "run_c_legacy/by_match.csv": {
+      "sha256": "4d413284409641344307273c2604c7807cc402088969659604395c0036a33e73",
+      "bytes": 786745
+    },
+    "run_c_legacy/common_policies.csv": {
+      "sha256": "f809735525a1a96361aabf8553d059b5caae65f590a9f5bfdba4925ca9230fab",
+      "bytes": 10068
+    },
+    "run_c_legacy/common_scores.csv": {
+      "sha256": "737d7ebaef55c452a787fdefd56b72a212aacedd924cdb76f18ed0572a550215",
+      "bytes": 3150
+    },
+    "run_c_legacy/event_scores.csv": {
+      "sha256": "67357925af5e4d2c0cddea3986b106aac9214e667cb6a454bafb8501a58d903d",
+      "bytes": 9527
+    },
+    "run_c_legacy/folds.json": {
+      "sha256": "963acf0ce867c778fdd41d147c39922614c7f990432fb9bc50c448b19b8a9e9b",
+      "bytes": 28276
+    },
+    "run_c_legacy/parameters.json": {
+      "sha256": "0b494d0b313d62a4bc5f236ef43c8e0323c889ee2c85a5b52fad9a9392b4accf",
+      "bytes": 71572
+    },
+    "run_c_legacy/point_predictions.parquet": {
+      "sha256": "9ca0c7cc90698fa4a56bd95ffa97daaeff7031c4926fed7f03b8a7bf477b39d4",
+      "bytes": 7885987
+    },
+    "run_c_legacy/policies.csv": {
+      "sha256": "efecf005663b47e00b2146973545acaa32557dd7a5604a3e7089e783b2235001",
+      "bytes": 58242
+    },
+    "run_c_legacy/predictions.parquet": {
+      "sha256": "952da01e99eb9b19345a088626aa78a63d59c83c0a6856f48b2d6326a9e9fda6",
+      "bytes": 7405601
+    },
+    "run_c_legacy/protocol_lock.json": {
+      "sha256": "3cbdab2a7388eddb6c3d87a98f724768331ffacceaf80edfd03888d05cc78f02",
+      "bytes": 1546
+    },
+    "run_c_legacy/reliability.csv": {
+      "sha256": "961591b19426bc5334d0e3251ed282add8726e94906a73d91b644245916a5e54",
+      "bytes": 18280
+    },
+    "run_c_legacy/role_counts.csv": {
+      "sha256": "ae9db1c5dc4bd85798ac876b4047263a3c89af93341eead07478ec1491789a4b",
+      "bytes": 387
+    },
+    "run_c_legacy/run_summary.json": {
+      "sha256": "2ef579d6470853853d74f114f7ab50e8a96c6c2d21516b305099ebc4034f0726",
+      "bytes": 1065
+    },
+    "run_c_legacy/scores.csv": {
+      "sha256": "0f83ce48ad434795fd09c82fd02abf1951ad93d8afd5a3044e3048cf52c5350d",
+      "bytes": 3154
+    },
+    "run_c_legacy/serve_technical_common.csv": {
+      "sha256": "d20dce95905734eaaef234c7a36d7decd663c649492547d18cabf35f5b3914ed",
+      "bytes": 3106
+    },
+    "run_c_legacy/technical_common.csv": {
+      "sha256": "0a424566c094c5d443303388f1370c99135bba6d23d6b5e7bd4a3fb6896e812e",
+      "bytes": 3102
+    },
+    "run_c_legacy/trials.csv": {
+      "sha256": "6c78864fdbf1298444539a5dc26c77f8a2280fd45ab94d7ceb7b28d910d6ef77",
+      "bytes": 2216
+    },
+    "run_c_updated/alerts.csv": {
+      "sha256": "04a4c6c1138cc2b97f47f061f6b153ef986c64633c4d368bfa39cffb4cebb7fd",
+      "bytes": 437302
+    },
+    "run_c_updated/by_match.csv": {
+      "sha256": "3ef6ceb4336102d9417ae47bf0387ba65c1faf99adc7b733f2ae4ffabe0f0dfb",
+      "bytes": 155149
+    },
+    "run_c_updated/common_policies.csv": {
+      "sha256": "b0f6a3803bd11698aaabcb6d2c0d2f76610a4bebc61d82f2e168cc81ff103bbb",
+      "bytes": 2008
+    },
+    "run_c_updated/common_scores.csv": {
+      "sha256": "2aa1f12c8429bc5c88808359357d00f022eaa8bdc79daf3fe6e3a3d228f5ab64",
+      "bytes": 749
+    },
+    "run_c_updated/event_scores.csv": {
+      "sha256": "af4902f3be7951871a400f15f20f382f86992acaae1b9355b07e8ab16b993648",
+      "bytes": 2013
+    },
+    "run_c_updated/folds.json": {
+      "sha256": "963acf0ce867c778fdd41d147c39922614c7f990432fb9bc50c448b19b8a9e9b",
+      "bytes": 28276
+    },
+    "run_c_updated/parameters.json": {
+      "sha256": "c5d4513ad4fc0df884cd99570faa664ccaed6dc05d4005d75c8fa80ed155b133",
+      "bytes": 1632
+    },
+    "run_c_updated/point_predictions.parquet": {
+      "sha256": "c72e5d2a0c9f9a64c52695f33a22eb09220c45f143877a400b6f6385c377787a",
+      "bytes": 2823774
+    },
+    "run_c_updated/policies.csv": {
+      "sha256": "ffa7964b04e453f227a4ef478787afd687c38fbbb5cd2dcabf57b5ce5f315152",
+      "bytes": 11468
+    },
+    "run_c_updated/predictions.parquet": {
+      "sha256": "58814cc26df37bee0c1e568f011544080004cf28df2bc8c86956754fc9bca4d4",
+      "bytes": 1766132
+    },
+    "run_c_updated/protocol_lock.json": {
+      "sha256": "56c9124c1051a9b12b491bf0ee91556a624e42521514f0015968392759d12d04",
+      "bytes": 1547
+    },
+    "run_c_updated/reliability.csv": {
+      "sha256": "41b8a520915e0ec1f8b634b2ce7060d111df9c77b53c953ab9012bf5521c7587",
+      "bytes": 3381
+    },
+    "run_c_updated/role_counts.csv": {
+      "sha256": "ae9db1c5dc4bd85798ac876b4047263a3c89af93341eead07478ec1491789a4b",
+      "bytes": 387
+    },
+    "run_c_updated/run_summary.json": {
+      "sha256": "b3c79ceeb78e1d19edf7c9ec3474c25fc3629deffa5a4a5031a690bba29af6af",
+      "bytes": 1213
+    },
+    "run_c_updated/scores.csv": {
+      "sha256": "1a67ae51b25d54a1c89ba000f0cc0aab763a03e1d95c06fa01a1bd7b1f1480c2",
+      "bytes": 754
+    },
+    "run_c_updated/serve_technical_common.csv": {
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "bytes": 1
+    },
+    "run_c_updated/technical_common.csv": {
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "bytes": 1
+    },
+    "run_c_updated/trials.csv": {
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "bytes": 1
+    },
+    "run_c_delayed/alerts.csv": {
+      "sha256": "bbcb548303e54f72549bf630dbacff4e58f1201df0e4e610679bc8eccf1735d9",
+      "bytes": 441183
+    },
+    "run_c_delayed/by_match.csv": {
+      "sha256": "60608930e966accb4fefafbb3d440307b5b5220028be9c8ccc45118d6689cee5",
+      "bytes": 155038
+    },
+    "run_c_delayed/common_policies.csv": {
+      "sha256": "b7018836a61007256c13c15c57c5770ac05b86cc9c7e8136741fecec643de6e6",
+      "bytes": 2028
+    },
+    "run_c_delayed/common_scores.csv": {
+      "sha256": "c6d3ae43d3671291388d5d49ed177c9c35ff53d3bffa3771ca7167e771341177",
+      "bytes": 753
+    },
+    "run_c_delayed/event_scores.csv": {
+      "sha256": "73197105d4097d5c4ec5f499ccd06c8f93244459000da63115a69f1940171c58",
+      "bytes": 2018
+    },
+    "run_c_delayed/folds.json": {
+      "sha256": "963acf0ce867c778fdd41d147c39922614c7f990432fb9bc50c448b19b8a9e9b",
+      "bytes": 28276
+    },
+    "run_c_delayed/parameters.json": {
+      "sha256": "c5d4513ad4fc0df884cd99570faa664ccaed6dc05d4005d75c8fa80ed155b133",
+      "bytes": 1632
+    },
+    "run_c_delayed/point_predictions.parquet": {
+      "sha256": "7ac1df74baae0967456024b9addbd16378d25a7388c68ed9a7be71a49c86f92a",
+      "bytes": 2823424
+    },
+    "run_c_delayed/policies.csv": {
+      "sha256": "300df6bce02e4ce9b1dc5795572013d2972e1206264be4e1d85b44ac3ca48940",
+      "bytes": 11442
+    },
+    "run_c_delayed/predictions.parquet": {
+      "sha256": "fc0279cade2248508d0f80ff2d50f364bb28ae8ba03a4f49329184f8a169fda0",
+      "bytes": 1760463
+    },
+    "run_c_delayed/protocol_lock.json": {
+      "sha256": "099e1189336a6a46cd09848c8015ae451fb2dd52699ba99fd4f6185806a0a280",
+      "bytes": 1547
+    },
+    "run_c_delayed/reliability.csv": {
+      "sha256": "94e3307d69d476dffb63df6e30dc5c6b820d107d2766326f2c924ae45148840b",
+      "bytes": 3419
+    },
+    "run_c_delayed/role_counts.csv": {
+      "sha256": "ae9db1c5dc4bd85798ac876b4047263a3c89af93341eead07478ec1491789a4b",
+      "bytes": 387
+    },
+    "run_c_delayed/run_summary.json": {
+      "sha256": "00e76766e71cf38c2ab40fa80a3be74c95912e1d3c63e91f9b889b0f8043c4b9",
+      "bytes": 1214
+    },
+    "run_c_delayed/scores.csv": {
+      "sha256": "7c2d90537c5fd2cc981ebbb3b32330cfc5b30ef46f51f1a62d130458b45e53cd",
+      "bytes": 750
+    },
+    "run_c_delayed/serve_technical_common.csv": {
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "bytes": 1
+    },
+    "run_c_delayed/technical_common.csv": {
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "bytes": 1
+    },
+    "run_c_delayed/trials.csv": {
+      "sha256": "01ba4719c80b6fe911b091a7c05124b64eeece964e09c058ef8f9805daca546b",
+      "bytes": 1
+    },
+    "audit/event_sensitivity.csv": {
+      "sha256": "6c4e7bf4ce248315a1cadc0ada4431ac5e4b7ec30fc74a7398bec31d0abe5eba",
+      "bytes": 76637
+    },
+    "audit/paired.csv": {
+      "sha256": "a15e0dc016abd719570792d83ad8dc332bf0129fb1586e3a258f555ef96fca8f",
+      "bytes": 125654
+    },
+    "audit/technical_ab_common.csv": {
+      "sha256": "abd3d024c7e845eca5ac664fcbc414b2511c936cf7e00c6bbc04a05b0f1305e1",
+      "bytes": 3953
+    },
+    "audit/temporal_feature_impact.csv": {
+      "sha256": "35dcdbf4d763c81e218b0c340efe208a053914f6728324dbb07a9061cb61b075",
+      "bytes": 1542
+    },
+    "audit.log": {
+      "sha256": "433bf93f6f279c44f4a795cdf2f86aabc8163174207572841676dfa23e75772b",
+      "bytes": 28
+    },
+    "history_sources.log": {
+      "sha256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "bytes": 0
+    },
+    "qualification_b.log": {
+      "sha256": "269175fd81847a700829ef14afbe49382f567f62e8e48c4d2ee59649ac8ce4c3",
+      "bytes": 800
+    },
+    "qualification_c.log": {
+      "sha256": "22180829536d23122fa096831c2126be6950c632c32125f2250ba1cd208aaff7",
+      "bytes": 800
+    },
+    "run_b_legacy.log": {
+      "sha256": "daf21083715cd7145f29dd1dbcdb4d1e907017b77a520756a52a1726696f6f90",
+      "bytes": 78
+    },
+    "run_c_delayed.log": {
+      "sha256": "a0c181c84c3fa861a03803b20f3289947929c0eb5eb63418276f38d6ff88791c",
+      "bytes": 83
+    },
+    "run_c_legacy.log": {
+      "sha256": "aed4733ce502f393b6f92782a6bc3ad33ec4d02c2fe59af819724427810fbbde",
+      "bytes": 80
+    },
+    "run_c_updated.log": {
+      "sha256": "23dc09d2afaa6128b78bc47dcb4779619748237af728de23635f9bdadcf291b8",
+      "bytes": 83
+    },
+    "test_p10.log": {
+      "sha256": "fab0b9cad9d719a14903092066aa2f1342fb4c6576a061fc6d368156f7d5e5f9",
+      "bytes": 710
+    },
+    "test_p12.log": {
+      "sha256": "365a6f304c4c179e92c7835fc11e557624c1cb884d1fccd1a9d21e5408218675",
+      "bytes": 99
+    },
+    "reproduction.json": {
+      "sha256": "a002fd30ce24595447d481baf9adcb0f0f8b4ad4f5975ea453d1dfade7bde9f0",
+      "bytes": 13080
+    }
+  },
+  "team_only_root": "P12-R2/隔离 复现 审查版",
+  "source_code_commit": "2b23fdd7b011db9c0ad2e15a959e13aeec421bcc",
+  "frozen_inputs": {
+    "P9-R r3": "9ced9f37aaa314c52a3dd07cad5a59d615f049ccf2fd35513c563c8e21402c1f",
+    "P10": "fabfc27974152d0a0dcba34215bf143e8c668b62500c4bbefd333edcdb5e64b1",
+    "P9-R r3 audit": "ceb5c3e83b31a411627c64bbd3e135b547cf5472466fe4cba4ce5584e8d19f57",
+    "P12 phase 1": "33c09ec72267f5d11e74f548b968ce26a2d65dac9b3c547f797c1c2fb7a06225"
+  }
+}

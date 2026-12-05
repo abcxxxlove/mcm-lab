@@ -1,0 +1,86 @@
+{
+  "macOS": {
+    "elapsed_seconds": 165.8839854589969,
+    "platform": "macOS-27.0.1-arm64-arm-64bit-Mach-O",
+    "python": "3.14.0 (v3.14.0:ebf955df7a8, Oct  7 2025, 08:20:14) [Clang 16.0.0 (clang-1600.0.26.6)]",
+    "compiler": "Apple clang version 21.0.0 (clang-2100.3.34.2)",
+    "packages": {
+      "numpy": "2.5.5",
+      "pandas": "3.1.1",
+      "scipy": "1.18.1",
+      "pyarrow": "26.0.1",
+      "pytest": "9.2.0"
+    },
+    "sources_rebuilt": true,
+    "commands": [
+      {
+        "log": "history_sources.log",
+        "exit_status": 0,
+        "elapsed": 0.6771622920023219
+      },
+      {
+        "log": "qualification_b.log",
+        "exit_status": 0,
+        "elapsed": 5.045846416000131
+      },
+      {
+        "log": "qualification_c.log",
+        "exit_status": 0,
+        "elapsed": 6.7347960410006635
+      },
+      {
+        "log": "run_b_legacy.log",
+        "exit_status": 0,
+        "elapsed": 46.873225499999535
+      },
+      {
+        "log": "run_c_legacy.log",
+        "exit_status": 0,
+        "elapsed": 61.991155667001294
+      },
+      {
+        "log": "run_c_updated.log",
+        "exit_status": 0,
+        "elapsed": 18.15086991700082
+      },
+      {
+        "log": "run_c_delayed.log",
+        "exit_status": 0,
+        "elapsed": 18.250088374999905
+      },
+      {
+        "log": "audit.log",
+        "exit_status": 0,
+        "elapsed": 3.408441874998971
+      },
+      {
+        "log": "test_p10.log",
+        "exit_status": 0,
+        "elapsed": 1.1469771660013066
+      },
+      {
+        "log": "test_p12.log",
+        "exit_status": 0,
+        "elapsed": 2.136337416999595
+      }
+    ],
+    "compared_files": 52,
+    "compared_rows": 1051170,
+    "native_public_synthetic_cases": 4,
+    "P12_python_cases": 38,
+    "P10_python_cases": 4,
+    "tolerances": {
+      "atol": 1e-10,
+      "rtol": 1e-09
+    }
+  },
+  "inputs": {
+    "input_b/expanded_development.parquet": "99ace944c0e1dc96ea81779fe13b3d0376dd4f32035b74ed6fae83824341f41e",
+    "input_c/expanded_development.parquet": "0bf4063f84f9943cc1277cec14c56f8a73d24491b6bb0a9884bd46cbfdaf8f7a"
+  },
+  "windows_full": "not run",
+  "test_opened": false,
+  "verified_source_code_commit": "2b23fdd7b011db9c0ad2e15a959e13aeec421bcc",
+  "review_run_pre_parse_event_whitelist": true,
+  "ci_public_tests": "macOS and Windows passed"
+}

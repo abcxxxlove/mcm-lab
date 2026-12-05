@@ -1,0 +1,116 @@
+{
+  "initial_run_url": "https://github.com/abcxxxlove/mcm-lab/actions/runs/47546253435",
+  "initial_failure": "Before jobs: workflow YAML scalar containing --only-binary=:all: needed block quoting; actionlint reported line 31.",
+  "latest_run_url": "https://github.com/abcxxxlove/mcm-lab/actions/runs/47546683233",
+  "tested_commit": "2b23fdd7b011db9c0ad2e15a959e13aeec421bcc",
+  "conclusion": "success",
+  "jobs": [
+    {
+      "id": 145756765447,
+      "name": "public-tests (windows-latest)",
+      "conclusion": "success",
+      "html_url": "https://github.com/abcxxxlove/mcm-lab/actions/runs/47546683233/job/145756765447",
+      "runner_name": "GitHub Actions 1000000000",
+      "steps": [
+        {
+          "name": "Set up job",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "conclusion": "success"
+        },
+        {
+          "name": "Install synthetic-test dependencies",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run prefix regressions and synthetic gradient check",
+          "conclusion": "success"
+        },
+        {
+          "name": "Compile C++17 and run (macOS)",
+          "conclusion": "skipped"
+        },
+        {
+          "name": "Run msys2/setup-msys2@v2",
+          "conclusion": "success"
+        },
+        {
+          "name": "Compile C++17 and run (Windows MinGW-w64)",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "conclusion": "success"
+        }
+      ]
+    },
+    {
+      "id": 145756765730,
+      "name": "public-tests (macos-latest)",
+      "conclusion": "success",
+      "html_url": "https://github.com/abcxxxlove/mcm-lab/actions/runs/47546683233/job/145756765730",
+      "runner_name": "GitHub Actions 1000000001",
+      "steps": [
+        {
+          "name": "Set up job",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run actions/setup-python@v5",
+          "conclusion": "success"
+        },
+        {
+          "name": "Install synthetic-test dependencies",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run prefix regressions and synthetic gradient check",
+          "conclusion": "success"
+        },
+        {
+          "name": "Compile C++17 and run (macOS)",
+          "conclusion": "success"
+        },
+        {
+          "name": "Run msys2/setup-msys2@v2",
+          "conclusion": "skipped"
+        },
+        {
+          "name": "Compile C++17 and run (Windows MinGW-w64)",
+          "conclusion": "skipped"
+        },
+        {
+          "name": "Post Run actions/setup-python@v5",
+          "conclusion": "success"
+        },
+        {
+          "name": "Post Run actions/checkout@v4",
+          "conclusion": "success"
+        },
+        {
+          "name": "Complete job",
+          "conclusion": "success"
+        }
+      ]
+    }
+  ],
+  "scope": "Nine public Python regressions and four native synthetic C++ cases on each runner; full research inputs absent."
+}

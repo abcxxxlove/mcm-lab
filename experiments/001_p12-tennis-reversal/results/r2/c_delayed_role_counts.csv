@@ -1,0 +1,13 @@
+fold,role,matches,points,issued,segments
+0,train,71,16391,5139,171
+0,calibration,38,8356,2753,86
+0,policy,24,5130,1643,57
+0,assessment,111,24358,7584,271
+1,train,128,28559,8952,297
+1,calibration,71,15879,5077,174
+1,policy,45,9797,3090,114
+1,assessment,29,6656,2239,79
+2,train,143,31873,10015,330
+2,calibration,80,17955,5841,201
+2,policy,50,11063,3502,133
+2,assessment,110,26439,8125,255
