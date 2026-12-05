@@ -1,0 +1,8 @@
+# Keep the base repository dependency-light.
+# Add project-specific packages here when a project needs them.
+# Example:
+# numpy
+# pandas
+# scipy
+# matplotlib
+# scikit-learn
