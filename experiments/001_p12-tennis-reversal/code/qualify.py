@@ -5,6 +5,8 @@ from hashlib import sha256
 import json
 from pathlib import Path
 from time import perf_counter
+from tempfile import TemporaryDirectory
+import shutil
 import sys
 
 import numpy as np
@@ -87,10 +89,40 @@ def new_serve_features(raw):
     return pd.DataFrame(out).reset_index(drop=True)
 
 
+def charting_roland_garros_only(root):
+    """Stage only the permitted event before any match/point CSV parsing."""
+    from batch8b.external_study import RAW, mcp_cohort
+
+    match_name="charting-m-matches.csv"
+    point_name="charting-m-points-2020s.csv"
+    master=Path("研究与开发/外部数据/raw/sackmann/atp/atp_players.csv")
+    with TemporaryDirectory(prefix="P12 R2 charting ") as temp:
+        dest=Path(temp)
+        (dest/RAW).mkdir(parents=True)
+        (dest/master).parent.mkdir(parents=True,exist_ok=True)
+        shutil.copy2(root/master,dest/master)
+        admitted=set()
+        with (root/RAW/match_name).open("rb") as source, (dest/RAW/match_name).open("wb") as sink:
+            sink.write(source.readline())
+            for line in source:
+                key=line.partition(b",")[0].strip(b'"')
+                if key.startswith(b"2024") and key[8:].startswith(b"-M-Roland_Garros-"):
+                    admitted.add(key)
+                    sink.write(line)
+        if not admitted:
+            raise ValueError("No admissible Roland Garros charting entries")
+        with (root/RAW/point_name).open("rb") as source, (dest/RAW/point_name).open("wb") as sink:
+            sink.write(source.readline())
+            for line in source:
+                if line.partition(b",")[0].strip(b'"') in admitted:
+                    sink.write(line)
+        yield from mcp_cohort(dest)
+
+
 def extend(root, baseline, out, *, expanded=False, additions=None, legacy_input=None):
     from batch3.history_calendar import legal_pool, KEY
     from batch8b.external_study import (EVENTS, DRAWS, EXT, RAW, name, resolve,
-        identity_source, actual_point_data, mcp_cohort, refs)
+        identity_source, actual_point_data, refs)
     from batch3.historical_ability import Hyper, fit
     from batch8b.portable import MODERN5
 
@@ -241,7 +273,7 @@ def extend(root, baseline, out, *, expanded=False, additions=None, legacy_input=
         from zoneinfo import ZoneInfo
         cutoff=str(pd.Timestamp(lo).tz_localize(ZoneInfo(zone)).tz_convert("UTC").date())
         accept(passed,cohort,cutoff,surface,tag)
-    for k,sex,code,surface,lo,hi,era,passed,rows in mcp_cohort(root):
+    for k,sex,code,surface,lo,hi,era,passed,rows in charting_roland_garros_only(root):
         for filename in ("charting-m-matches.csv","charting-m-points-2020s.csv","data_dictionary.txt"):
             records.append(register(root/RAW/filename,root,CHART+filename,"charting source or field dictionary"))
         for row in rows:
