@@ -1,0 +1,56 @@
+{
+  "approval_status": "提交待审查",
+  "scientific_execution": "development_completed_with_independence_and_platform_limits",
+  "scientific_nomination": "limited_signal_no_upgrade",
+  "published_reference": "P9-R r3 M0 unchanged",
+  "qualification": {
+    "matches_external": 245,
+    "new_to_development_matches": 165,
+    "external_points": 56757,
+    "old_development_matches": 24,
+    "old_development_points": 5707,
+    "assessed_time_forward_matches": 173,
+    "assessed_points": 40797,
+    "assessed_H10_E_windows": 1403,
+    "assessed_H10_3_class": 12622,
+    "assessed_H10_conditional": 10069,
+    "eligible_segments": 437
+  },
+  "folds": {
+    "old": 6,
+    "new": 3,
+    "feedback": 3
+  },
+  "feedback_inner_trials": 66,
+  "random_reference_matches": 480,
+  "best": {
+    "model": "role_Beta",
+    "primary": "LL2",
+    "value": 0.324578,
+    "H1_best_baseline": 0.32544,
+    "relative_percent": 0.265,
+    "paired_point_LL2_95pct": [
+      -0.002803,
+      0.001219
+    ],
+    "official_model_changed": false
+  },
+  "new_independent": {
+    "reserved": "2024-usopen",
+    "opened": false,
+    "qualified": false,
+    "reason": "development guard not met"
+  },
+  "prior_official_seven_row_access": 0,
+  "platform": {
+    "macOS": "executed",
+    "Windows": "native not executed",
+    "windows_x64_pip_dry_resolve": true
+  },
+  "tests": {
+    "P12": 21,
+    "P10": 4,
+    "isolated_quantitative_tables": 24,
+    "isolated_extra_diagnostic_tables": 5
+  }
+}

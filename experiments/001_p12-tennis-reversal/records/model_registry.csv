@@ -1,0 +1,46 @@
+stage,model,family,example_first_fold_coefficients,role
+old,H1,legal point path,0,historical parameters fixed or estimated before target event
+old,M0_refit,legal point path,5,point fold fit
+old,EWMA,legal point path,6,point fold fit
+old,R1,legal point path,6,point fold fit
+old,LongD20,legal point path,8,point fold fit
+old,M0_nonlinear,expanded legal point path,8,point fold fit
+old,dual_point,expanded legal point path,7,point fold fit
+old,M0_ridge_x0,legal point path,5,point fold fit
+old,M0_ridge_x0.1,legal point path,5,point fold fit
+old,M0_ridge_x10,legal point path,5,point fold fit
+old,M0_ridge_x100,legal point path,5,point fold fit
+old,E1_intercept,condition or coverage logit,1,inner condition or coverage fit
+old,E2_old_residual,condition or coverage logit,4,inner condition or coverage fit
+old,E3_double_scale,condition or coverage logit,4,inner condition or coverage fit
+old,E4_regularized,condition or coverage logit,21,inner condition or coverage fit
+old,E4D_raw,direct multi-logit,42,inner condition or coverage fit
+old,E4D_projected,direct multi-logit,42,inner condition or coverage fit
+old,E7_fusion,weighted blend,1,policy selection
+new,H1,legal point path,0,historical parameters fixed or estimated before target event
+new,M0_refit,legal point path,5,point fold fit
+new,EWMA,legal point path,6,point fold fit
+new,M0_nonlinear,expanded legal point path,8,point fold fit
+new,dual_point,expanded legal point path,7,point fold fit
+new,E1_intercept,condition or coverage logit,1,inner condition or coverage fit
+new,E2_old_residual,condition or coverage logit,4,inner condition or coverage fit
+new,E3_double_scale,condition or coverage logit,4,inner condition or coverage fit
+new,E4_base,condition or coverage logit,13,inner condition or coverage fit
+new,E4_regularized,condition or coverage logit,21,inner condition or coverage fit
+new,E4_quadratic,condition or coverage logit,28,inner condition or coverage fit
+new,E4_standalone_conditional,condition or coverage logit,21,inner condition or coverage fit
+new,E4_base_tech,condition or coverage logit,21,inner condition or coverage fit
+new,E4_dynamic_tech,condition or coverage logit,29,inner condition or coverage fit
+new,E4D_raw,direct multi-logit,42,inner condition or coverage fit
+new,E4D_projected,direct multi-logit,42,inner condition or coverage fit
+new,E7_fusion,weighted blend,1,policy selection
+feedback,role_Beta,Bayesian online role point path,1,one discrete shrinkage factor selected; inherited optional score fit
+feedback,role_Beta_score,Bayesian online role point path,1,one discrete shrinkage factor selected; inherited optional score fit
+feedback,H1_coverage_head,condition or coverage logit,21,inner condition or coverage fit
+feedback,H1_conditional_head,condition or coverage logit,21,inner condition or coverage fit
+feedback,H1_spline_head,condition or coverage logit,33,inner condition or coverage fit
+feedback,H1_serve_tech,condition or coverage logit,25,inner condition or coverage fit
+feedback,H1_conditional_mix,weighted blend,1,policy selection
+feedback,H1_HistGradientBoosting,depth-constrained probability tree,,policy LL2 tune; four fixed hyperparameter axes
+feedback,F01_EWMA_persistence,future interval target ridge,1,auxiliary
+feedback,F01_dual_residual,future interval target ridge,3,auxiliary

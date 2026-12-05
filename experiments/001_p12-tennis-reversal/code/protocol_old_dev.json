@@ -1,0 +1,17 @@
+{
+  "role": "Previously exposed P10 24-match development, never independent",
+  "seed": 20241212,
+  "label": {"window": 12, "role_minimum": 4, "threshold_integer_percent": 20, "confirmation": 3, "horizon": 10, "target": "anchor", "source": "observed"},
+  "folds": "Exact six P10 folds: point fitting 8 matches, downstream fitting 8, policy 4, assessment 4",
+  "fixed_threshold": 0.35,
+  "bootstrap_draws": 2000,
+  "point_candidates": ["H1", "M0_refit", "EWMA", "R1", "LongD20", "M0_ridge_x0", "M0_ridge_x0.1", "M0_ridge_x10", "M0_ridge_x100", "M0_nonlinear", "dual_point"],
+  "risk_candidates": ["H1", "M0_refit", "EWMA", "R1", "LongD20", "M0_nonlinear", "dual_point", "E1_intercept", "E2_old_residual", "E3_double_scale", "E4_regularized", "E4D_raw", "E4D_projected", "E7_fusion"],
+  "ridge_sum_original": 0.10,
+  "point_nonlinear_ridge_average": 0.002,
+  "direct_ridge_average": [0.003, 0.03, 0.3],
+  "conditional_offset": "exact, fixed q, logit adjustment on interior r only, structural 0 and 1 retained",
+  "scores": "common keys; raw LL3 and LL2 with infinity retained, BS3, BS2, tie-aware AP, q and pE Brier; identical issued keys and label eligibility",
+  "exclusions": "r3 sync manifest's official_seven_prohibited; no old official outcome input",
+  "stop": "one fixed diagnostic matrix; failed fits recorded; no held-fold reselection"
+}

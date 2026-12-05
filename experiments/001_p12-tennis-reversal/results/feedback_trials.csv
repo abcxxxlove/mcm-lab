@@ -1,0 +1,67 @@
+fold,model,parameter,criterion,value,ok
+0,role_Beta,16,training prequential LL points,0.6539250716046824,
+0,role_Beta,48,training prequential LL points,0.651416092727358,
+0,role_Beta,144,training prequential LL points,0.6505525564938496,
+0,role_Beta,432,training prequential LL points,0.6506265742065622,
+0,role_Beta_score,16,training prequential LL points,0.6548734882532691,
+0,role_Beta_score,48,training prequential LL points,0.6519409037100463,
+0,role_Beta_score,144,training prequential LL points,0.6506475602756604,
+0,role_Beta_score,432,training prequential LL points,0.6504394141970389,
+0,H1_coverage_head,0.03,q LL (policy),0.4176361239745287,True
+0,H1_coverage_head,0.3,q LL (policy),0.4111825744390118,True
+0,H1_conditional_head,0.03,r LL (policy),0.35959712655638065,True
+0,H1_conditional_head,0.3,r LL (policy),0.35539599784406856,True
+0,H1_spline_head,0.03,r LL (policy),0.36047273621487014,True
+0,H1_spline_head,0.3,r LL (policy),0.35547143750310306,True
+0,H1_serve_tech,0.03,r LL (policy),0.36172520003231257,True
+0,H1_serve_tech,0.3,r LL (policy),0.3551236881522238,True
+0,H1_HistGradientBoosting,"(2, 60, 2.0)",LL2 (policy),0.3765937002346638,True
+0,H1_HistGradientBoosting,"(2, 100, 2.0)",LL2 (policy),0.3787218518990006,True
+0,H1_HistGradientBoosting,"(2, 100, 8.0)",LL2 (policy),0.3763841015111479,True
+0,H1_HistGradientBoosting,"(3, 60, 2.0)",LL2 (policy),0.37469601909181083,True
+0,H1_HistGradientBoosting,"(3, 100, 2.0)",LL2 (policy),0.3817417745582212,True
+0,H1_HistGradientBoosting,"(3, 100, 8.0)",LL2 (policy),0.37322917583524484,True
+1,role_Beta,16,training prequential LL points,0.6551283272445554,
+1,role_Beta,48,training prequential LL points,0.6525413936000212,
+1,role_Beta,144,training prequential LL points,0.6516119753480292,
+1,role_Beta,432,training prequential LL points,0.6516383857601091,
+1,role_Beta_score,16,training prequential LL points,0.6561021776431163,
+1,role_Beta_score,48,training prequential LL points,0.6530175727283761,
+1,role_Beta_score,144,training prequential LL points,0.6516152922825397,
+1,role_Beta_score,432,training prequential LL points,0.6513407049885334,
+1,H1_coverage_head,0.03,q LL (policy),0.40879261995188704,True
+1,H1_coverage_head,0.3,q LL (policy),0.4062486006631182,True
+1,H1_conditional_head,0.03,r LL (policy),0.3451953173373362,True
+1,H1_conditional_head,0.3,r LL (policy),0.3433692992329149,True
+1,H1_spline_head,0.03,r LL (policy),0.3462772941169388,True
+1,H1_spline_head,0.3,r LL (policy),0.3438483049823583,True
+1,H1_serve_tech,0.03,r LL (policy),0.3452683565529703,True
+1,H1_serve_tech,0.3,r LL (policy),0.34321570061542506,True
+1,H1_HistGradientBoosting,"(2, 60, 2.0)",LL2 (policy),0.3498316401166225,True
+1,H1_HistGradientBoosting,"(2, 100, 2.0)",LL2 (policy),0.3482759569201174,True
+1,H1_HistGradientBoosting,"(2, 100, 8.0)",LL2 (policy),0.34877970498692185,True
+1,H1_HistGradientBoosting,"(3, 60, 2.0)",LL2 (policy),0.3492057000735368,True
+1,H1_HistGradientBoosting,"(3, 100, 2.0)",LL2 (policy),0.35299625195446893,True
+1,H1_HistGradientBoosting,"(3, 100, 8.0)",LL2 (policy),0.35250970102745527,True
+2,role_Beta,16,training prequential LL points,0.656070821904616,
+2,role_Beta,48,training prequential LL points,0.6535300067980971,
+2,role_Beta,144,training prequential LL points,0.6526809060528969,
+2,role_Beta,432,training prequential LL points,0.652777042936872,
+2,role_Beta_score,16,training prequential LL points,0.657072084891731,
+2,role_Beta_score,48,training prequential LL points,0.6540062630247925,
+2,role_Beta_score,144,training prequential LL points,0.6526670200056497,
+2,role_Beta_score,432,training prequential LL points,0.65245473296301,
+2,H1_coverage_head,0.03,q LL (policy),0.3902510572059201,True
+2,H1_coverage_head,0.3,q LL (policy),0.3896983874844126,True
+2,H1_conditional_head,0.03,r LL (policy),0.34383142470293154,True
+2,H1_conditional_head,0.3,r LL (policy),0.3425990710643071,True
+2,H1_spline_head,0.03,r LL (policy),0.34461292488817213,True
+2,H1_spline_head,0.3,r LL (policy),0.34324659333715124,True
+2,H1_serve_tech,0.03,r LL (policy),0.34375709901242185,True
+2,H1_serve_tech,0.3,r LL (policy),0.3424032826717032,True
+2,H1_HistGradientBoosting,"(2, 60, 2.0)",LL2 (policy),0.35102319279480426,True
+2,H1_HistGradientBoosting,"(2, 100, 2.0)",LL2 (policy),0.3507367551192806,True
+2,H1_HistGradientBoosting,"(2, 100, 8.0)",LL2 (policy),0.35113514388883554,True
+2,H1_HistGradientBoosting,"(3, 60, 2.0)",LL2 (policy),0.35002782476090316,True
+2,H1_HistGradientBoosting,"(3, 100, 2.0)",LL2 (policy),0.3510144740449881,True
+2,H1_HistGradientBoosting,"(3, 100, 8.0)",LL2 (policy),0.35139318021613464,True

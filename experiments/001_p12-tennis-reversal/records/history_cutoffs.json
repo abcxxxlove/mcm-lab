@@ -1,0 +1,166 @@
+[
+  {
+    "cohort": "2023-usopen",
+    "cutoff": "2023-08-28",
+    "lower": "2020-08-28",
+    "pool_capture_bound": "2023-07-03",
+    "maximum_included_date": "2023-07-01",
+    "n": 7484,
+    "age_min": 58,
+    "eligible_rows_sha256": "ea7b289501155adbaee5c804bbf95a013cd2fb2cb54d584f05b260ac7d7540ac",
+    "optimization": {
+      "success": true,
+      "optimizer_success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "objective": 317200.0231623283,
+      "gradient_inf": 0.0030368803273141953,
+      "constraint_inf": 1.1102230246251565e-16,
+      "calls": 158,
+      "iterations": 149,
+      "seconds": 0.13051970900050947,
+      "n_params": 3141,
+      "pearson_ratio": 1.5079610092078017,
+      "graphs": {
+        "Hard": {
+          "components_with_edges": 17,
+          "active_roles": 832,
+          "likelihood_net_rank": 815
+        },
+        "Clay": {
+          "components_with_edges": 17,
+          "active_roles": 692,
+          "likelihood_net_rank": 675
+        },
+        "Grass": {
+          "components_with_edges": 9,
+          "active_roles": 476,
+          "likelihood_net_rank": 467
+        }
+      }
+    },
+    "excluded_event_tag": "2023-560"
+  },
+  {
+    "cohort": "2021-frenchopen",
+    "cutoff": "2021-05-29",
+    "lower": "2018-05-29",
+    "pool_capture_bound": "2021-05-29",
+    "maximum_included_date": "2021-05-23",
+    "n": 6067,
+    "age_min": 6,
+    "eligible_rows_sha256": "482fde2501fa6297635978c5bb6c55965708fc32279b9521067543c0261c0485",
+    "optimization": {
+      "success": true,
+      "optimizer_success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "objective": 265123.09150208015,
+      "gradient_inf": 0.00033474177930736815,
+      "constraint_inf": 9.020562075079397e-17,
+      "calls": 130,
+      "iterations": 121,
+      "seconds": 0.08410258300136775,
+      "n_params": 2649,
+      "pearson_ratio": 1.5247905972836895,
+      "graphs": {
+        "Hard": {
+          "components_with_edges": 7,
+          "active_roles": 738,
+          "likelihood_net_rank": 731
+        },
+        "Clay": {
+          "components_with_edges": 9,
+          "active_roles": 562,
+          "likelihood_net_rank": 553
+        },
+        "Grass": {
+          "components_with_edges": 7,
+          "active_roles": 338,
+          "likelihood_net_rank": 331
+        }
+      }
+    },
+    "excluded_event_tag": "2021-520"
+  },
+  {
+    "cohort": "2024-wimbledon",
+    "cutoff": "2024-06-30",
+    "lower": "2021-06-30",
+    "pool_capture_bound": "2023-07-03",
+    "maximum_included_date": "2023-07-01",
+    "n": 5392,
+    "age_min": 365,
+    "eligible_rows_sha256": "e24226c76a36346349d3985f7a61ca34e4c31ede89a98f0a305ed4f46ac5db37",
+    "optimization": {
+      "success": true,
+      "optimizer_success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "objective": 155310.44424516766,
+      "gradient_inf": 0.0004574080742956177,
+      "constraint_inf": 6.245004513516506e-17,
+      "calls": 111,
+      "iterations": 106,
+      "seconds": 0.07633262500166893,
+      "n_params": 2925,
+      "pearson_ratio": 1.5002538971129784,
+      "graphs": {
+        "Hard": {
+          "components_with_edges": 19,
+          "active_roles": 738,
+          "likelihood_net_rank": 719
+        },
+        "Clay": {
+          "components_with_edges": 17,
+          "active_roles": 636,
+          "likelihood_net_rank": 619
+        },
+        "Grass": {
+          "components_with_edges": 7,
+          "active_roles": 458,
+          "likelihood_net_rank": 451
+        }
+      }
+    },
+    "excluded_event_tag": "2024-540"
+  },
+  {
+    "cohort": "2024-roland-garros-charting",
+    "cutoff": "2024-05-25",
+    "lower": "2021-05-25",
+    "pool_capture_bound": "2023-07-03",
+    "maximum_included_date": "2023-07-01",
+    "n": 5704,
+    "age_min": 329,
+    "eligible_rows_sha256": "8c96b050c8c135641639f4e6db08b083d9396532c3012bdd15919f2ab1385410",
+    "optimization": {
+      "success": true,
+      "optimizer_success": true,
+      "message": "CONVERGENCE: RELATIVE REDUCTION OF F <= FACTR*EPSMCH",
+      "objective": 170989.85052405746,
+      "gradient_inf": 0.00024144780480839234,
+      "constraint_inf": 5.551115123125783e-17,
+      "calls": 110,
+      "iterations": 104,
+      "seconds": 0.07754416600073455,
+      "n_params": 2937,
+      "pearson_ratio": 1.4965781982650856,
+      "graphs": {
+        "Hard": {
+          "components_with_edges": 19,
+          "active_roles": 738,
+          "likelihood_net_rank": 719
+        },
+        "Clay": {
+          "components_with_edges": 17,
+          "active_roles": 662,
+          "likelihood_net_rank": 645
+        },
+        "Grass": {
+          "components_with_edges": 7,
+          "active_roles": 470,
+          "likelihood_net_rank": 463
+        }
+      }
+    },
+    "excluded_event_tag": "2024-520"
+  }
+]

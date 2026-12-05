@@ -1,0 +1,16 @@
+stage,execution,status,scope,record
+initial,three locked archive validation,passed,selected 128 paths,sync_manifest.json
+D,authority expansion and legal replay,passed,245 matches and 56757 points,data_qualification.csv
+old,P10 fixed six-fold diagnostics,passed,66 point fits including fixed evaluations and 84 risk fold-model outputs,results/old
+expanded,time-forward three outer events,passed,15 point fits including fixed references and 51 risk fold-model outputs,results/new
+feedback dependency,scikit-learn import first try,recovered,missing narwhals required by pinned version,requirements.txt
+feedback support,first attempt raw 1-q at exact q boundary,blocked then fixed,machine roundoff assigned tiny nonzero U on class with exact forbidden support,added structural-zero dedicated regression
+test fixture,initial manually predicted sign incorrect,corrected fixture,synthetic point9 result adjusted to enforce published origin,test_p12.py
+test fixture,manual speed average check was indexed three points too late,corrected fixture,speed early window remains constant at earlier checked origin,test_p12.py
+expanded normalization,normalize conserved mass and impose representable q endpoints,verified,float changes of machine order; archived scientific and later rerun versions preserved,results and reproduce
+E7,first full distribution convex mixture,negative,feedback fixes q for agreed factorized comparison,feedback/scores.csv
+E5,spline df,verified,3 effective columns per variable after omitting redundant basis; predeclared4 pre-drop,feedback.py
+D04,learning sizes by legal fold,passed,33 point-size-model fold variants with risk sample cap by role,new/learning_curve.csv
+F01,complete horizon auxiliary prediction,passed,12174 known complete horizon starts,feedback/F01_scores.csv
+A03,legal fixed ability simulation,passed,24 match reference prefixes and 20 replicates per match,diagnostics/legal_random_reference.csv
+G,independent candidate opening,not triggered,no candidate meets development practical screening and alert stability,protocol_feedback.json

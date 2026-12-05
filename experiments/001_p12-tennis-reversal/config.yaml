@@ -1,0 +1,17 @@
+study: P12 retrospective tennis reversal
+seed: 20241212
+protocols:
+  old_development: code/protocol_old_dev.json
+  expansion: code/protocol_new_dev.json
+  exposed_feedback: code/protocol_feedback.json
+horizon_points: 10
+publication_window_points: 12
+minimum_points_each_serve_role: 4
+direction_threshold: 0.20
+confirmation_windows: 3
+primary_metric: LL2
+fixed_alert_threshold: 0.35
+paired_bootstrap_whole_match_replicates: 2000
+held_test:
+  event: 2024 US Open men's singles
+  outcomes_opened: false

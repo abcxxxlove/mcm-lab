@@ -1,0 +1,10 @@
+id,issue,status,evidence,decision
+P12-I01,P11正式成稿缺失,待补文件,02_P12_实验协议与数据资格.md,待取得后做逐段论文更新索引
+P12-I02,2401298本地指纹与任务书不同,有限使用,本地页码及两种SHA记录,仅用已核学术思路不给对比性能结论
+P12-I03,新测试逐分资格未开放,仍封存,data/qualification_feedback/split_manifest.json,保存2024美网整赛事块
+P12-I04,Windows原生运行,未实测,static_platform.json,队友按READMЕ运行记录
+P12-I05,赛后档案上传时序和2024历史缺口,科学限制,data/qualification_feedback/history_qualification.json,保留回顾性资格
+P12-I06,技术现场时延与部分缺失,科学限制,technical_common.csv与feature_availability.csv,反馈只用已结束点并留缺失
+P12-I07,分角色更新的有限效益,保留研究,feedback/scores.csv与paired.csv,不替换P9主模型
+P12-I08,E8联合目标,本轮未启动,03_科学实验、告警及论文证据.md,局部效益不足以支持
+P12-I09,原P6的T1/T3校准,历史限制继续,P11官方冻结推断报告,不在P12追加推断

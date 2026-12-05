@@ -1,0 +1,17 @@
+{
+  "role": "Exposed development follow-up. Same held folds as the registered expanded run. Test outcomes unopened.",
+  "question": "Can serve-specific updating, a support-preserving q calibration, or bounded conditional nonlinear effects repair the observed baseline gap?",
+  "candidate_grid": {
+    "role_specific_prior_counts": [16,48,144,432],
+    "conditional_ridge": [0.03,0.3],
+    "q_ridge": [0.03,0.3],
+    "spline_df_per_selected_variable": 4,
+    "alert_grid": [0.1,0.15,0.2,0.25,0.3,0.35,0.4,0.45,0.5,0.6]
+  },
+  "stop": "Single finite feedback pass. Independently evaluate only a candidate that clears the agreed development screen with no probability gate deterioration and no evident alert deficit.",
+  "reference": "all of H1, EWMA, M0_refit with exact legal paths",
+  "q_calibration": "Only interior q. Preserve all structural zeros and r unless explicitly separately modeled.",
+  "fusion": "Exploratory fixed-q ablation will use H1 conditional likelihood as an offset and keep H1 q.",
+  "future_residual": "Auxiliary, H=10 complete common origins only; zero, slope-only EWMA and double scale with fixed ridge, not used in H10 risk fitting.",
+  "tech": "New completed-point role-separated second serve and serve speed deltas, qualification gated at positive physically plausible observations and registered event source; omit if no reliable raw fields."
+}
